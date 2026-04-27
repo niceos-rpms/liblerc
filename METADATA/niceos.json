@@ -1,0 +1,118 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:esri:lerc:*:*:*:*:*:*:*:*",
+      "reason": "github Esri/lerc"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:liblerc:liblerc:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "cmake",
+      "gcc-c++",
+      "python3-devel"
+    ],
+    "Requires": [
+      "liblerc(x86-64) = 4.0.0-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/liblerc@4.0.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "9053f384db184e48e9ff379c080c69064ec41eef5c9469c58e21e334ac91bc18",
+  "metadata_format": 2,
+  "package_dir": "liblerc",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/liblerc.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "lerc-4.0.0.tar.gz",
+        "gost12": "d9cd19ee4107e58ecd974598f33ca67701b530081a09164d47a6205779a0c725",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "lerc-4.0.0.tar.gz",
+        "remote_url": "https://github.com/Esri/lerc/archive/v4.0.0/lerc-4.0.0.tar.gz",
+        "sha256": "91431c2b16d0e3de6cbaea188603359f87caed08259a645fd5a3805784ee30a0",
+        "size": 4710408,
+        "token": "https://github.com/Esri/lerc/archive/v4.0.0/lerc-4.0.0.tar.gz",
+        "wanted": "lerc-4.0.0.tar.gz"
+      },
+      {
+        "dst_name": "lerc-dllver.patch",
+        "gost12": "78d3ac969ea00338e7d08406efe0f610c245f1af5ed5990f70b7fdb6a0438527",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "lerc-dllver.patch",
+        "remote_url": null,
+        "sha256": "d9b0a77fc241462e940894c35824d9ccf834ed13f913098440cc128043cfc430",
+        "size": 579,
+        "token": "lerc-dllver.patch",
+        "wanted": "lerc-dllver.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 1,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "4.0.0-1",
+    "gost12": "ddd2689cc2c5934e82cf48ba032d890560e4a0838093f3da6607332c56d98c81",
+    "license": "Apache-2.0",
+    "name_tag": "liblerc",
+    "preprocessed_sha256": "f62dbee26485866ebb4b369b5620429b52478f6d4c80392475700481181aa8b8",
+    "release": "1",
+    "sha256": "311eadc374d8c9859c13c1dad7ab9635399448263ba870a339068874074712ad",
+    "summary": "Library for Limited Error Raster Compression",
+    "url": "https://github.com/Esri/lerc",
+    "version": "4.0.0"
+  },
+  "upstream_hints": {
+    "github": [
+      "Esri/lerc"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

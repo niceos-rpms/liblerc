@@ -1,0 +1,64 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "liblerc",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "4.0.0-1",
+        "old": "4.0.0-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "liblerc",
+        "old": "liblerc"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "4.0.0",
+        "old": "4.0.0"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 2,
+      "old_total": 2,
+      "removed": [],
+      "unchanged": [
+        "lerc-4.0.0.tar.gz",
+        "lerc-dllver.patch"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "311eadc374d8c9859c13c1dad7ab9635399448263ba870a339068874074712ad",
+      "exists_in_core": true,
+      "new_sha256": "311eadc374d8c9859c13c1dad7ab9635399448263ba870a339068874074712ad",
+      "old_lock_sha256": "311eadc374d8c9859c13c1dad7ab9635399448263ba870a339068874074712ad"
+    },
+    "spec_file": "liblerc.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "liblerc",
+  "run_id": "20260427T175349Z"
+}

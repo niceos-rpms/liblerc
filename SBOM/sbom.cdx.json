@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Esri/lerc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "liblerc",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "liblerc"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.0.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "311eadc374d8c9859c13c1dad7ab9635399448263ba870a339068874074712ad"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "9053f384db184e48e9ff379c080c69064ec41eef5c9469c58e21e334ac91bc18"
+        }
+      ],
+      "purl": "pkg:rpm/liblerc@4.0.0-1",
+      "type": "library",
+      "version": "4.0.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "91431c2b16d0e3de6cbaea188603359f87caed08259a645fd5a3805784ee30a0"
+        }
+      ],
+      "name": "lerc-4.0.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/Esri/lerc/archive/v4.0.0/lerc-4.0.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "lerc-4.0.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d9b0a77fc241462e940894c35824d9ccf834ed13f913098440cc128043cfc430"
+        }
+      ],
+      "name": "lerc-dllver.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "lerc-dllver.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "lerc-dllver.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Esri/lerc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "liblerc",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "liblerc"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.0.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "311eadc374d8c9859c13c1dad7ab9635399448263ba870a339068874074712ad"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "9053f384db184e48e9ff379c080c69064ec41eef5c9469c58e21e334ac91bc18"
+        }
+      ],
+      "purl": "pkg:rpm/liblerc@4.0.0-1",
+      "type": "library",
+      "version": "4.0.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

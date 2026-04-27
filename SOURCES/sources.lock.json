@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "lerc-4.0.0.tar.gz",
+      "gost12": "d9cd19ee4107e58ecd974598f33ca67701b530081a09164d47a6205779a0c725",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "lerc-4.0.0.tar.gz",
+      "remote_url": "https://github.com/Esri/lerc/archive/v4.0.0/lerc-4.0.0.tar.gz",
+      "sha256": "91431c2b16d0e3de6cbaea188603359f87caed08259a645fd5a3805784ee30a0",
+      "size": 4710408,
+      "token": "https://github.com/Esri/lerc/archive/v4.0.0/lerc-4.0.0.tar.gz",
+      "wanted": "lerc-4.0.0.tar.gz"
+    },
+    {
+      "dst_name": "lerc-dllver.patch",
+      "gost12": "78d3ac969ea00338e7d08406efe0f610c245f1af5ed5990f70b7fdb6a0438527",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "lerc-dllver.patch",
+      "remote_url": null,
+      "sha256": "d9b0a77fc241462e940894c35824d9ccf834ed13f913098440cc128043cfc430",
+      "size": 579,
+      "token": "lerc-dllver.patch",
+      "wanted": "lerc-dllver.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "liblerc",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "4.0.0-1",
+    "name": "liblerc",
+    "release": "1",
+    "version": "4.0.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "liblerc.spec",
+    "gost12": "ddd2689cc2c5934e82cf48ba032d890560e4a0838093f3da6607332c56d98c81",
+    "preprocessed_sha256": "f62dbee26485866ebb4b369b5620429b52478f6d4c80392475700481181aa8b8",
+    "sha256": "311eadc374d8c9859c13c1dad7ab9635399448263ba870a339068874074712ad"
+  }
+}
